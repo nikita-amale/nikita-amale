@@ -83,7 +83,7 @@ An application designed to manage doctor appointments, scheduling, and appointme
   <a href="https://github.com/nikita-amale">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/nikita-amale-343606251/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
